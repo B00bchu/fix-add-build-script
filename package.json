@@ -1,0 +1,18 @@
+{
+  "name": "solero-dashboard",
+  "version": "1.0.0",
+  "dependencies": {
+    "lucide-react": "latest",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-is": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+    "react-scripts": "5.0.1",
+    "recharts": "latest",
+    "typescript": "^3.2.1 || ^4",
+    "xlsx": "latest"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  }
+}
